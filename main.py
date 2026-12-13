@@ -6,4 +6,4 @@ for _ in[0]*int(a[0]):
   for y in x-1,x+1,x-c,x+c:
    if g[y]!='#'and d[y]<0:d[y]=d[x]+1;q+=y,
  o+=d[g.find('E')],
-open('/output/'+i[:-2]+'out','w').write('\n'.join(map(str,o))+'\n')
+open('/output/'+i[:-2]+'out','w').write('\n'.join(map(str,o)))
